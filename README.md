@@ -1,75 +1,56 @@
-# Foodie – Food Delivery Website
+# JavaScript Quiz Application
 
 ## About the Project
-Foodie is a simple and attractive food delivery website developed using HTML and CSS. It allows users to explore different food categories, view featured restaurants, check special offers, and find contact information.
-
-The project is created as part of my B.Tech web development assignment to practise HTML and CSS concepts.
+This is a simple Quiz Application developed using JavaScript. It asks the user a series of questions, checks their answers, and displays the final score at the end.
 
 ## Features
-- Attractive homepage with food images.
-- Navigation bar with Categories, Restaurants, Offers, and Contact sections.
-- Food search section with location and category options.
-- Different food categories such as Pizza, Burgers, Sushi, Indian, Chinese, and Desserts.
-- Featured restaurants with ratings.
-- Special offers and discounts.
-- Customer reviews section.
-- Email subscription form.
-- Login and Sign Up links.
-- Responsive design for desktop, tablet, and mobile screens.
+- Displays 5 quiz questions.
+- Takes answers using the `prompt()` function.
+- Checks whether the entered answer is correct.
+- Displays a message for correct and incorrect answers.
+- Shows the correct answer when the user answers incorrectly.
+- Displays the final score after completing the quiz.
 
 ## Technologies Used
-- **HTML5:** Used to create the structure of the website.
-- **CSS3:** Used for styling, layouts, colors, and responsive design.
+- JavaScript
 
-## Website Sections
-
-1. **Home:** Introduces the Foodie food delivery website.
-2. **Categories:** Displays different food categories.
-3. **Restaurants:** Shows featured restaurants and their ratings.
-4. **Offers:** Displays special discounts and offers.
-5. **Reviews:** Displays customer feedback.
-6. **Contact:** Provides an email subscription form.
-
-## Project Structure
-
-```text
-Foodie/
-│
-├── index.html
-├── style.css
-└── README.md
-```
+## Questions Included
+1. What is the capital of France?
+2. Which planet is known as the Red Planet?
+3. What is 5 + 7?
+4. Who is the President of Russia?
+5. Which language is used for web development?
 
 ## How to Run the Project
 
-1. Download or clone the project repository.
-2. Open the project folder in Visual Studio Code.
-3. Make sure `index.html` and `style.css` are in the same folder.
-4. Open `index.html` in your web browser.
-5. Explore the different sections of the website.
+1. Save the JavaScript code in a file named `quiz.js`.
+2. Create an HTML file and link the JavaScript file using:
 
-## Learning Outcomes
-- Learned how to structure a website using HTML.
-- Practised styling webpages using CSS.
-- Understood CSS Grid and Flexbox.
-- Learned how to create navigation links.
-- Practised designing forms and buttons.
-- Learned how to use images in webpages.
-- Understood responsive web design using media queries.
+   ```html
+   <script src="quiz.js"></script>
+   ```
+
+3. Open the HTML file in a web browser.
+4. Answer the questions displayed in the popup boxes.
+5. View your final score after completing the quiz.
+
+## Concepts Used
+- JavaScript Arrays
+- Objects
+- Functions
+- `for` Loop
+- `if-else` Conditions
+- Variables
+- `prompt()` Function
+- `alert()` Function
+- String Methods (`toLowerCase()` and `trim()`)
 
 ## Future Improvements
-- Add JavaScript functionality.
-- Implement a working food search feature.
-- Add an online ordering system.
-- Add user login and registration functionality.
-- Connect the website to a database.
+- Add more quiz questions.
+- Add multiple-choice options.
+- Create a timer for each question.
+- Improve the user interface using HTML and CSS.
+- Store and display previous scores.
 
 ## Conclusion
-This project helped me improve my knowledge of HTML and CSS. It also gave me practical experience in designing a food delivery website with different sections and a responsive layout.
-
----
-
-**Project Name:** Foodie – Food Delivery Website  
-**Created by:** Ananya Singh  
-**Course:** B.Tech Computer Science and Engineering  
-**University:** KR Mangalam University
+This project demonstrates the basic use of JavaScript concepts to create an interactive quiz. It is useful for understanding arrays, loops, functions, conditions, and user input in JavaScript.
